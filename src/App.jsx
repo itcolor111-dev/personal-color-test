@@ -1114,6 +1114,15 @@ export default function App() {
                 <div className="celebNames">{view.celebs[lang]}</div>
               </div>
 
+              <a
+                className="btn ghost bigBtn courseBtn"
+                href={CONFIG.COURSE_URL}
+                target="_blank"
+                rel="noreferrer"
+              >
+                {rt.courseBtn}
+              </a>
+
               <button
                 type="button"
                 className="btn primary bigBtn"
@@ -1138,15 +1147,6 @@ export default function App() {
                 rel="noreferrer"
               >
                 {rt.productBtn}
-              </a>
-
-              <a
-                className="btn ghost bigBtn courseBtn"
-                href={CONFIG.COURSE_URL}
-                target="_blank"
-                rel="noreferrer"
-              >
-                {rt.courseBtn}
               </a>
 
 
